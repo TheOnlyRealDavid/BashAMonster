@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bash")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae81e5131d04dacbaa1613ef3363fdb5d44ad709")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb188e1b0cb06cd54598dd44c4136f64cf4065ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bash")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bash")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

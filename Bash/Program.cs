@@ -60,3 +60,16 @@ while(P.HeroHp > 0 && E.EnemyHp > 0)
     Console.ReadLine();
     Console.Clear();
 }
+
+if(P.HeroHp < 0)
+{
+    Console.WriteLine($"{E.EnemyName} won the fight");
+    Console.ReadLine();
+
+}
+
+else if(E.EnemyHp < 0)
+{
+    Console.WriteLine($"{P.HeroName} won the fight");
+    Console.ReadLine();
+}
