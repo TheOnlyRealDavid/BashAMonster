@@ -1,9 +1,19 @@
+using System.Reflection.Metadata;
+using System.Runtime.CompilerServices;
+
 public class Player
 {
+    public String HeroName;
+    public string RandomNameGenerator()
+    {
+        string[] names = ["Aragorn", "Anakin", "Optimus Prime"];
+        int randomName = Random.Shared.Next(names.Length); 
 
-    string[] names = ["Aragorn", "Anakin", "Optimus Prime"];
-    int randomName = Random.Shared.Next(names.Length);
-    Console.WriteLine($"{names[randomName]}");
+        HeroName = names[randomName];
+        return HeroName;
+    }
+
+
     int Hp = Random.Shared.Next(200, 500);
     int Dmg = Random.Shared.Next(20, 50);
 }
