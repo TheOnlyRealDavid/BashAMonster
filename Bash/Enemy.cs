@@ -15,6 +15,6 @@ public class Enemy
     }
 
 
-    int EnemyHp = Random.Shared.Next(200, 500);
-    int EnemyDmg = Random.Shared.Next(20, 50);
+    public int EnemyHp = Random.Shared.Next(200, 500);
+    public int EnemyDmg;
 }

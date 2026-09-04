@@ -44,3 +44,19 @@ else if(NameHero == "No")
     Console.ReadLine();
     Console.Clear();
 }
+
+while(P.HeroHp > 0 && E.EnemyHp > 0)
+{
+    Console.WriteLine($"{P.HeroName}: {P.HeroHp} Health");
+    E.EnemyDmg = Random.Shared.Next(20, 50);
+    P.HeroHp -= E.EnemyDmg;
+    Console.WriteLine($"{E.EnemyName} did {E.EnemyDmg}");
+
+    Console.WriteLine($"{E.EnemyName}: {E.EnemyHp} Health");
+    P.HeroDmg = Random.Shared.Next(20, 50);
+    E.EnemyHp -= P.HeroDmg;
+    Console.WriteLine($"{P.HeroName} did {P.HeroDmg}");
+
+    Console.ReadLine();
+    Console.Clear();
+}
