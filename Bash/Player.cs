@@ -14,6 +14,6 @@ public class Player
     }
 
 
-    int Hp = Random.Shared.Next(200, 500);
-    int Dmg = Random.Shared.Next(20, 50);
+    int HeroHp = Random.Shared.Next(200, 500);
+    int HeroDmg = Random.Shared.Next(20, 50);
 }

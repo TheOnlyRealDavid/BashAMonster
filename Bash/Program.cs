@@ -1,6 +1,10 @@
 ﻿using System.Security.Cryptography.X509Certificates;
+using Bash;
 
 Player P = new Player();
+Enemy E = new Enemy();
+
+E.RandomNameGenerator();
 
 Console.WriteLine("Welcome to Bash A Monster, (press enter to continue)");
 Console.ReadLine();
